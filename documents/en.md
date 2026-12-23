@@ -6,6 +6,9 @@
 
 [**DAV Server**](https://github.com/Zhoucheng133/DAV-Server) | **★ DAV Docker**
 
+> [!NOTE]
+> The **frontend** of this project was primarily built using **Vibe Coding**. If you encounter any issues, please feel free to submit an issue or a pull request (PR).
+
 A modern WebDAV service management panel built with Go (Fiber) and React (Vite + Tailwind). It allows you to easily create, configure, start, and stop multiple independent WebDAV service instances through a visualized web interface and manage local directories efficiently.
 
 If you need a desktop GUI program, visit the [**DAV Server**](https://github.com/Zhoucheng133/DAV-Server) repo.
